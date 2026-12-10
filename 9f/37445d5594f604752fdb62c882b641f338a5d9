@@ -1,0 +1,25 @@
+docs/PROFILING.md
+  s_685070e24cc818::t_3ccf45f06ced2e 236-240
+karate-profiling/src/main/java/io/karatelabs/profiling/Workloads.java
+  s_685070e24cc818::t_0cf52f440bd1c7 31,68
+karate-profiling/src/main/java/io/karatelabs/profiling/workload/MatchMarkersWorkload.java
+  s_685070e24cc818::t_b3546e6eeb7309 1-96
+karate-profiling/src/main/resources/workload/match-markers.feature
+  s_685070e24cc818::t_2c4bceab33760b 1-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9f37445d5594f604752fdb62c882b641f338a5d9",
+  "prompts": {},
+  "sessions": {
+    "s_685070e24cc818": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "914fa700-8647-45e5-998e-7239f3d0cf1a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Javier Harto Vallejo <281634402+javierhva@users.noreply.github.com>"
+    }
+  }
+}
