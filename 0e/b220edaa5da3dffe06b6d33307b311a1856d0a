@@ -1,0 +1,27 @@
+karate-core/src/main/java/io/karatelabs/core/KarateJs.java
+  s_685070e24cc818::t_f1e2dcaaa85fb6 201-206,247
+karate-core/src/main/java/io/karatelabs/core/KarateJsBase.java
+  s_685070e24cc818::t_d0e06864650ad2 477
+karate-core/src/main/java/io/karatelabs/core/ScenarioRuntime.java
+  s_685070e24cc818::t_c9397ff2e415d6 671,1621
+karate-core/src/main/java/io/karatelabs/core/Suite.java
+  s_685070e24cc818::t_7c99367fff5fd8 48,135-139,141,143,573-574,576,590,594-595,599-600
+karate-core/src/test/java/io/karatelabs/core/SuiteProgramCacheTest.java
+  s_685070e24cc818::t_1b11dc32ecd085 101-113,158-308
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0eb220edaa5da3dffe06b6d33307b311a1856d0a",
+  "prompts": {},
+  "sessions": {
+    "s_685070e24cc818": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "914fa700-8647-45e5-998e-7239f3d0cf1a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Javier Harto Vallejo <281634402+javierhva@users.noreply.github.com>"
+    }
+  }
+}
