@@ -1,0 +1,33 @@
+karate-core/src/main/java/io/karatelabs/core/StepResult.java
+  s_685070e24cc818::t_1886f1a1560a9c 33,297
+karate-core/src/main/java/io/karatelabs/output/HtmlReportWriter.java
+  s_685070e24cc818::t_0cbeca1643629d 55,903
+karate-core/src/main/java/io/karatelabs/output/LogMask.java
+  s_685070e24cc818::t_bbffece0d1824e 136,227
+karate-core/src/test/java/io/karatelabs/http/RequestHandlerTest.java
+  s_685070e24cc818::t_35cc03aae9dbe1 14,557
+karate-core/src/test/java/io/karatelabs/http/ServerIntegrationTest.java
+  s_685070e24cc818::t_6e23249c1cb8c1 16,338
+karate-core/src/test/java/io/karatelabs/output/ConfigLoggingMaskTest.java
+  s_685070e24cc818::t_c89fede2ca6386 49-50,276-290
+karate-core/src/test/java/io/karatelabs/output/HtmlReportWriterTest.java
+  s_685070e24cc818::t_a9bb3a9f4df0e1 46,1632-1666
+karate-core/src/test/java/io/karatelabs/output/JsonLinesEventWriterTest.java
+  s_685070e24cc818::t_8c5f8f55a7859d 40,331-379
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "84da8822ab803b5ff66b9386bd553c8e45ad9bff",
+  "prompts": {},
+  "sessions": {
+    "s_685070e24cc818": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "914fa700-8647-45e5-998e-7239f3d0cf1a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Javier Harto Vallejo <281634402+javierhva@users.noreply.github.com>"
+    }
+  }
+}
