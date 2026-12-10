@@ -1,0 +1,23 @@
+karate-js/src/main/java/io/karatelabs/js/JavaUtils.java
+  s_685070e24cc818::t_609701f2147945 155-159,161,294,367
+karate-js/src/test/java/io/karatelabs/js/DemoUtils.java
+  s_685070e24cc818::t_b2c504c6b5638d 9-12
+karate-js/src/test/java/io/karatelabs/js/ExternalBridgeTest.java
+  s_685070e24cc818::t_293b4885d6f4df 15,118-134
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c62d1419c66c7936e24f9468786b5ed4b7a3046e",
+  "prompts": {},
+  "sessions": {
+    "s_685070e24cc818": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "914fa700-8647-45e5-998e-7239f3d0cf1a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Javier Harto Vallejo <281634402+javierhva@users.noreply.github.com>"
+    }
+  }
+}
