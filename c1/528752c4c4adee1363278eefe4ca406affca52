@@ -1,0 +1,29 @@
+karate-core/src/main/java/io/karatelabs/core/ScenarioRuntime.java
+  s_685070e24cc818::t_e0f66f03eb704f 985-986,1009
+karate-core/src/main/java/io/karatelabs/core/StepExecutor.java
+  s_685070e24cc818::t_415fdbdb7a5f1e 547-548
+karate-core/src/test/java/io/karatelabs/core/StepCallTest.java
+  s_685070e24cc818::t_7654bf809bde04 67-104
+karate-js/src/main/java/io/karatelabs/js/Bindings.java
+  s_685070e24cc818::t_70fccea9fb7cb8 53,131-137
+karate-js/src/main/java/io/karatelabs/js/BindingsStore.java
+  s_685070e24cc818::t_3ee0c986c8336e 159-169
+karate-js/src/test/java/io/karatelabs/js/BindingsTest.java
+  s_685070e24cc818::t_a6a99176828652 351-395
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c1528752c4c4adee1363278eefe4ca406affca52",
+  "prompts": {},
+  "sessions": {
+    "s_685070e24cc818": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "914fa700-8647-45e5-998e-7239f3d0cf1a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Javier Harto Vallejo <281634402+javierhva@users.noreply.github.com>"
+    }
+  }
+}
