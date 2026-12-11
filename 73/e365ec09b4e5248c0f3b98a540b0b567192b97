@@ -1,0 +1,21 @@
+karate-core/src/main/java/io/karatelabs/http/ApacheHttpClient.java
+  s_685070e24cc818::t_44d71200eae366 385,425-429,1196-1207
+karate-core/src/test/java/io/karatelabs/http/ApacheHttpClientSharedManagerTest.java
+  s_685070e24cc818::t_07c0848f1a93ee 1-135
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "73e365ec09b4e5248c0f3b98a540b0b567192b97",
+  "prompts": {},
+  "sessions": {
+    "s_685070e24cc818": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "914fa700-8647-45e5-998e-7239f3d0cf1a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Javier Harto Vallejo <281634402+javierhva@users.noreply.github.com>"
+    }
+  }
+}
