@@ -1,0 +1,31 @@
+karate-core/src/main/java/io/karatelabs/core/StepExecutor.java
+  s_685070e24cc818::t_c4baca33db1315 2537-2540,2556,2614-2660,2693-2694,2718-2719
+karate-core/src/main/java/io/karatelabs/http/HttpRequestBuilder.java
+  s_607d424cebdb4b::t_e609d612a3b219 110-114,117
+karate-core/src/test/java/io/karatelabs/core/StepHttpTest.java
+  s_685070e24cc818::t_0329c35f936be4 1954-2015
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e3f6d5d5e6baf19fc637750c3573d37fcdc0dab0",
+  "prompts": {},
+  "sessions": {
+    "s_607d424cebdb4b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4d83cd7e-6de1-4dd8-abce-63582f9264f4",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Javier Harto Vallejo <281634402+javierhva@users.noreply.github.com>"
+    },
+    "s_685070e24cc818": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "914fa700-8647-45e5-998e-7239f3d0cf1a",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Javier Harto Vallejo <281634402+javierhva@users.noreply.github.com>"
+    }
+  }
+}
