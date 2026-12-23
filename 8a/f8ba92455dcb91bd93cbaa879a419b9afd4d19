@@ -1,0 +1,23 @@
+karate-core/src/main/java/io/karatelabs/core/StepExecutor.java
+  s_685070e24cc818::t_1d0a86537b0e9f 2537-2540,2557,2617-2663,2696-2697,2721-2722
+karate-core/src/main/java/io/karatelabs/http/HttpRequestBuilder.java
+  s_685070e24cc818::t_356b394db26d68 110-114,117
+karate-core/src/test/java/io/karatelabs/core/StepHttpTest.java
+  s_685070e24cc818::t_a5b44aebebbeff 1914-1975
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8af8ba92455dcb91bd93cbaa879a419b9afd4d19",
+  "prompts": {},
+  "sessions": {
+    "s_685070e24cc818": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "914fa700-8647-45e5-998e-7239f3d0cf1a",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Javier Harto Vallejo <281634402+javierhva@users.noreply.github.com>"
+    }
+  }
+}
