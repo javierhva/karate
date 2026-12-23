@@ -1,0 +1,27 @@
+docs/GATLING.md
+  s_685070e24cc818::t_f262ebbbf19eaa 1598
+karate-core/src/main/java/io/karatelabs/core/StepExecutor.java
+  s_685070e24cc818::t_8945fc75634dc3 2544,2546,2549,2559-2562,2572,2725,2736
+karate-core/src/main/java/io/karatelabs/http/HttpRequestBuilder.java
+  s_685070e24cc818::t_518da5ce3d692a 172-176
+karate-core/src/test/java/io/karatelabs/core/RunListenerTest.java
+  s_685070e24cc818::t_fb726cb444bffd 39,596-641
+karate-core/src/test/java/io/karatelabs/core/StepHttpTest.java
+  s_685070e24cc818::t_b1bd083f9f248f 27,2008-2042
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7c31df1311d805a3e731b841cfe6635ba3851268",
+  "prompts": {},
+  "sessions": {
+    "s_685070e24cc818": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "914fa700-8647-45e5-998e-7239f3d0cf1a",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Javier Harto Vallejo <281634402+javierhva@users.noreply.github.com>"
+    }
+  }
+}
