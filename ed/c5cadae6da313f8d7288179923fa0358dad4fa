@@ -1,0 +1,29 @@
+docs/MIGRATION_GUIDE.md
+  s_685070e24cc818::t_7ae06ca42ad599 448
+karate-core/src/main/java/io/karatelabs/core/KarateJs.java
+  s_685070e24cc818::t_a1a331b42723ce 302-303
+karate-core/src/main/java/io/karatelabs/core/StepExecutor.java
+  s_685070e24cc818::t_43b4ac46d673c3 3833,4059-4060,4120-4121
+karate-core/src/test/java/io/karatelabs/core/StepXmlTest.java
+  s_685070e24cc818::t_54a37ed4aeea75 713-734
+karate-core/src/test/resources/io/karatelabs/core/xml/comment-first.xml
+  s_685070e24cc818::t_64339fa14e8e20 1-4
+karate-js/src/main/java/io/karatelabs/common/Xml.java
+  s_685070e24cc818::t_588b85deea9270 2234-2235
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "edc5cadae6da313f8d7288179923fa0358dad4fa",
+  "prompts": {},
+  "sessions": {
+    "s_685070e24cc818": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "914fa700-8647-45e5-998e-7239f3d0cf1a",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Javier Harto Vallejo <281634402+javierhva@users.noreply.github.com>"
+    }
+  }
+}
