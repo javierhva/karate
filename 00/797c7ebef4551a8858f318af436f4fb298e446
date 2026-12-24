@@ -1,0 +1,33 @@
+docs/DESIGN.md
+  s_685070e24cc818::t_98b4ed7d000cfe 104-105
+karate-core/src/main/java/io/karatelabs/core/KarateJsBase.java
+  s_685070e24cc818::t_492f034d6d5f3d 36,104,112-118
+karate-core/src/main/java/io/karatelabs/core/ResponseMarkers.java
+  s_685070e24cc818::t_7c7234c17bf8f5 1-138
+karate-core/src/main/java/io/karatelabs/core/ScenarioRuntime.java
+  s_685070e24cc818::t_89a6ca06225592 173,208,257,1947-1949,1952-1959,1963-1964,1999-2011
+karate-core/src/main/java/io/karatelabs/core/StepExecutor.java
+  s_685070e24cc818::t_f86580afb8bc3a 2682,3873-3882,3887,4035,4083-4085,4124-4126
+karate-core/src/main/java/io/karatelabs/core/Suite.java
+  s_685070e24cc818::t_8812ffe97e392c 184,1784-1787
+karate-core/src/main/java/io/karatelabs/http/HttpRequestBuilder.java
+  s_685070e24cc818::t_a00e908dce0ec1 102-109,115,182-186
+karate-core/src/test/java/io/karatelabs/core/ResponseTextTest.java
+  s_685070e24cc818::t_a82ce9daac51f3 1-299
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "00797c7ebef4551a8858f318af436f4fb298e446",
+  "prompts": {},
+  "sessions": {
+    "s_685070e24cc818": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "914fa700-8647-45e5-998e-7239f3d0cf1a",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Javier Harto Vallejo <281634402+javierhva@users.noreply.github.com>"
+    }
+  }
+}
