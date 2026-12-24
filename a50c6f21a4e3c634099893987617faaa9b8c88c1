@@ -1,0 +1,43 @@
+karate-core/src/main/java/io/karatelabs/core/ScenarioRuntime.java
+  s_685070e24cc818::t_5464090203944f 1523-1532,1553
+karate-core/src/main/java/io/karatelabs/core/Suite.java
+  s_685070e24cc818::t_0dd218a45d782d 36,38,134-139,565-597
+karate-core/src/test/java/io/karatelabs/core/SuiteProgramCacheTest.java
+  s_685070e24cc818::t_0bc477c871eb6a 1-145
+karate-js/src/main/java/io/karatelabs/js/Engine.java
+  s_685070e24cc818::t_528e17f9aac74b 235-238,244-257,579
+karate-js/src/test/java/io/karatelabs/js/EngineTest.java
+  s_685070e24cc818::t_c5e1a6c78ee702 67-90
+karate-js/src/test/java/io/karatelabs/js/SlotFrameTest.java
+  s_685070e24cc818::t_9b6271e9ae80a8 308-345
+docs/PROFILING.md
+  s_685070e24cc818::t_150b260c907f4f 230-235
+karate-profiling/src/main/java/io/karatelabs/profiling/Workloads.java
+  s_685070e24cc818::t_d44428e42063cb 30,65-66
+karate-profiling/src/main/java/io/karatelabs/profiling/workload/JsHelpersWorkload.java
+  s_685070e24cc818::t_16a4f71a8f8e0e 1-98
+karate-profiling/src/main/resources/workload/js-helpers.feature
+  s_685070e24cc818::t_1858a4e4e48aa8 1-47
+karate-profiling/src/main/resources/workload/js-helpers/order.js
+  s_685070e24cc818::t_f95fbc4f21c338 1-15
+karate-profiling/src/main/resources/workload/js-helpers/summary.js
+  s_685070e24cc818::t_fdd0889f657ff1 1-9
+karate-profiling/src/main/resources/workload/js-helpers/totals.js
+  s_685070e24cc818::t_af0d5c1957bdcf 1-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a50c6f21a4e3c634099893987617faaa9b8c88c1",
+  "prompts": {},
+  "sessions": {
+    "s_685070e24cc818": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "914fa700-8647-45e5-998e-7239f3d0cf1a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Javier Harto Vallejo <281634402+javierhva@users.noreply.github.com>"
+    }
+  }
+}

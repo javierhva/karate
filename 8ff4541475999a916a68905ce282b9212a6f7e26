@@ -1,0 +1,21 @@
+karate-js/src/main/java/io/karatelabs/js/JsStringPrototype.java
+  s_685070e24cc818::t_abda75e2bdcd92 29,84-85,426-427,429,433-441
+karate-js/src/test/java/io/karatelabs/js/JsStringTest.java
+  s_685070e24cc818::t_bc74fb7ccaff1d 7,275-287
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8ff4541475999a916a68905ce282b9212a6f7e26",
+  "prompts": {},
+  "sessions": {
+    "s_685070e24cc818": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "914fa700-8647-45e5-998e-7239f3d0cf1a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Javier Harto Vallejo <281634402+javierhva@users.noreply.github.com>"
+    }
+  }
+}

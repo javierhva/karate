@@ -1,0 +1,21 @@
+karate-core/src/main/java/io/karatelabs/core/StepExecutor.java
+  s_607d424cebdb4b::t_8fd5c9d2e7ea92 2616,2618,2731,2733
+karate-core/src/test/java/io/karatelabs/core/RunListenerTest.java
+  s_607d424cebdb4b::t_aa5d595f85a3b5 646-704
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1787a31fe5987c9ac87054d303f8eb882eb2d3c4",
+  "prompts": {},
+  "sessions": {
+    "s_607d424cebdb4b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4d83cd7e-6de1-4dd8-abce-63582f9264f4",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Javier Harto Vallejo <281634402+javierhva@users.noreply.github.com>"
+    }
+  }
+}
